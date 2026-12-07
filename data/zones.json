@@ -1,0 +1,1568 @@
+[
+  {
+    "season": "1996-97",
+    "zone": "Restricted Area",
+    "attempts": 70577,
+    "makes": 38644,
+    "fg_pct": 0.5475,
+    "points_per_shot": 1.0951,
+    "share_of_attempts": 0.3746
+  },
+  {
+    "season": "1996-97",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 22376,
+    "makes": 9705,
+    "fg_pct": 0.4337,
+    "points_per_shot": 0.8674,
+    "share_of_attempts": 0.1188
+  },
+  {
+    "season": "1996-97",
+    "zone": "Mid-Range",
+    "attempts": 75296,
+    "makes": 30308,
+    "fg_pct": 0.4025,
+    "points_per_shot": 0.805,
+    "share_of_attempts": 0.3997
+  },
+  {
+    "season": "1996-97",
+    "zone": "Left Corner 3",
+    "attempts": 3068,
+    "makes": 1214,
+    "fg_pct": 0.3957,
+    "points_per_shot": 1.1871,
+    "share_of_attempts": 0.0163
+  },
+  {
+    "season": "1996-97",
+    "zone": "Right Corner 3",
+    "attempts": 2689,
+    "makes": 1079,
+    "fg_pct": 0.4013,
+    "points_per_shot": 1.2038,
+    "share_of_attempts": 0.0143
+  },
+  {
+    "season": "1996-97",
+    "zone": "Above the Break 3",
+    "attempts": 14376,
+    "makes": 4815,
+    "fg_pct": 0.3349,
+    "points_per_shot": 1.0048,
+    "share_of_attempts": 0.0763
+  },
+  {
+    "season": "1997-98",
+    "zone": "Restricted Area",
+    "attempts": 63120,
+    "makes": 38014,
+    "fg_pct": 0.6022,
+    "points_per_shot": 1.2045,
+    "share_of_attempts": 0.3335
+  },
+  {
+    "season": "1997-98",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 26658,
+    "makes": 9862,
+    "fg_pct": 0.3699,
+    "points_per_shot": 0.7399,
+    "share_of_attempts": 0.1408
+  },
+  {
+    "season": "1997-98",
+    "zone": "Mid-Range",
+    "attempts": 69843,
+    "makes": 27175,
+    "fg_pct": 0.3891,
+    "points_per_shot": 0.7782,
+    "share_of_attempts": 0.369
+  },
+  {
+    "season": "1997-98",
+    "zone": "Left Corner 3",
+    "attempts": 2878,
+    "makes": 1053,
+    "fg_pct": 0.3659,
+    "points_per_shot": 1.0976,
+    "share_of_attempts": 0.0152
+  },
+  {
+    "season": "1997-98",
+    "zone": "Right Corner 3",
+    "attempts": 2688,
+    "makes": 1018,
+    "fg_pct": 0.3787,
+    "points_per_shot": 1.1362,
+    "share_of_attempts": 0.0142
+  },
+  {
+    "season": "1997-98",
+    "zone": "Above the Break 3",
+    "attempts": 24106,
+    "makes": 8249,
+    "fg_pct": 0.3422,
+    "points_per_shot": 1.0266,
+    "share_of_attempts": 0.1273
+  },
+  {
+    "season": "1998-99",
+    "zone": "Restricted Area",
+    "attempts": 35102,
+    "makes": 20893,
+    "fg_pct": 0.5952,
+    "points_per_shot": 1.1904,
+    "share_of_attempts": 0.31
+  },
+  {
+    "season": "1998-99",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 17208,
+    "makes": 6237,
+    "fg_pct": 0.3624,
+    "points_per_shot": 0.7249,
+    "share_of_attempts": 0.152
+  },
+  {
+    "season": "1998-99",
+    "zone": "Mid-Range",
+    "attempts": 42028,
+    "makes": 15980,
+    "fg_pct": 0.3802,
+    "points_per_shot": 0.7604,
+    "share_of_attempts": 0.3712
+  },
+  {
+    "season": "1998-99",
+    "zone": "Left Corner 3",
+    "attempts": 2119,
+    "makes": 812,
+    "fg_pct": 0.3832,
+    "points_per_shot": 1.1496,
+    "share_of_attempts": 0.0187
+  },
+  {
+    "season": "1998-99",
+    "zone": "Right Corner 3",
+    "attempts": 2011,
+    "makes": 731,
+    "fg_pct": 0.3635,
+    "points_per_shot": 1.0905,
+    "share_of_attempts": 0.0178
+  },
+  {
+    "season": "1998-99",
+    "zone": "Above the Break 3",
+    "attempts": 14765,
+    "makes": 4892,
+    "fg_pct": 0.3313,
+    "points_per_shot": 0.994,
+    "share_of_attempts": 0.1304
+  },
+  {
+    "season": "1999-00",
+    "zone": "Restricted Area",
+    "attempts": 58425,
+    "makes": 35588,
+    "fg_pct": 0.6091,
+    "points_per_shot": 1.2182,
+    "share_of_attempts": 0.2997
+  },
+  {
+    "season": "1999-00",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 29659,
+    "makes": 11060,
+    "fg_pct": 0.3729,
+    "points_per_shot": 0.7458,
+    "share_of_attempts": 0.1521
+  },
+  {
+    "season": "1999-00",
+    "zone": "Mid-Range",
+    "attempts": 74648,
+    "makes": 29478,
+    "fg_pct": 0.3949,
+    "points_per_shot": 0.7898,
+    "share_of_attempts": 0.3829
+  },
+  {
+    "season": "1999-00",
+    "zone": "Left Corner 3",
+    "attempts": 3897,
+    "makes": 1509,
+    "fg_pct": 0.3872,
+    "points_per_shot": 1.1617,
+    "share_of_attempts": 0.02
+  },
+  {
+    "season": "1999-00",
+    "zone": "Right Corner 3",
+    "attempts": 3925,
+    "makes": 1506,
+    "fg_pct": 0.3837,
+    "points_per_shot": 1.1511,
+    "share_of_attempts": 0.0201
+  },
+  {
+    "season": "1999-00",
+    "zone": "Above the Break 3",
+    "attempts": 24422,
+    "makes": 8443,
+    "fg_pct": 0.3457,
+    "points_per_shot": 1.0371,
+    "share_of_attempts": 0.1253
+  },
+  {
+    "season": "2000-01",
+    "zone": "Restricted Area",
+    "attempts": 56347,
+    "makes": 33814,
+    "fg_pct": 0.6001,
+    "points_per_shot": 1.2002,
+    "share_of_attempts": 0.2944
+  },
+  {
+    "season": "2000-01",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 30063,
+    "makes": 11128,
+    "fg_pct": 0.3702,
+    "points_per_shot": 0.7403,
+    "share_of_attempts": 0.1571
+  },
+  {
+    "season": "2000-01",
+    "zone": "Mid-Range",
+    "attempts": 72687,
+    "makes": 28417,
+    "fg_pct": 0.391,
+    "points_per_shot": 0.7819,
+    "share_of_attempts": 0.3798
+  },
+  {
+    "season": "2000-01",
+    "zone": "Left Corner 3",
+    "attempts": 3993,
+    "makes": 1520,
+    "fg_pct": 0.3807,
+    "points_per_shot": 1.142,
+    "share_of_attempts": 0.0209
+  },
+  {
+    "season": "2000-01",
+    "zone": "Right Corner 3",
+    "attempts": 4092,
+    "makes": 1559,
+    "fg_pct": 0.381,
+    "points_per_shot": 1.143,
+    "share_of_attempts": 0.0214
+  },
+  {
+    "season": "2000-01",
+    "zone": "Above the Break 3",
+    "attempts": 24182,
+    "makes": 8413,
+    "fg_pct": 0.3479,
+    "points_per_shot": 1.0437,
+    "share_of_attempts": 0.1264
+  },
+  {
+    "season": "2001-02",
+    "zone": "Restricted Area",
+    "attempts": 58361,
+    "makes": 34664,
+    "fg_pct": 0.594,
+    "points_per_shot": 1.1879,
+    "share_of_attempts": 0.3025
+  },
+  {
+    "season": "2001-02",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 28142,
+    "makes": 10879,
+    "fg_pct": 0.3866,
+    "points_per_shot": 0.7732,
+    "share_of_attempts": 0.1459
+  },
+  {
+    "season": "2001-02",
+    "zone": "Mid-Range",
+    "attempts": 71739,
+    "makes": 28091,
+    "fg_pct": 0.3916,
+    "points_per_shot": 0.7831,
+    "share_of_attempts": 0.3718
+  },
+  {
+    "season": "2001-02",
+    "zone": "Left Corner 3",
+    "attempts": 4303,
+    "makes": 1638,
+    "fg_pct": 0.3807,
+    "points_per_shot": 1.142,
+    "share_of_attempts": 0.0223
+  },
+  {
+    "season": "2001-02",
+    "zone": "Right Corner 3",
+    "attempts": 4259,
+    "makes": 1638,
+    "fg_pct": 0.3846,
+    "points_per_shot": 1.1538,
+    "share_of_attempts": 0.0221
+  },
+  {
+    "season": "2001-02",
+    "zone": "Above the Break 3",
+    "attempts": 26136,
+    "makes": 9086,
+    "fg_pct": 0.3476,
+    "points_per_shot": 1.0429,
+    "share_of_attempts": 0.1355
+  },
+  {
+    "season": "2002-03",
+    "zone": "Restricted Area",
+    "attempts": 57911,
+    "makes": 34267,
+    "fg_pct": 0.5917,
+    "points_per_shot": 1.1834,
+    "share_of_attempts": 0.302
+  },
+  {
+    "season": "2002-03",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 28393,
+    "makes": 11044,
+    "fg_pct": 0.389,
+    "points_per_shot": 0.7779,
+    "share_of_attempts": 0.1481
+  },
+  {
+    "season": "2002-03",
+    "zone": "Mid-Range",
+    "attempts": 70958,
+    "makes": 27455,
+    "fg_pct": 0.3869,
+    "points_per_shot": 0.7738,
+    "share_of_attempts": 0.37
+  },
+  {
+    "season": "2002-03",
+    "zone": "Left Corner 3",
+    "attempts": 4716,
+    "makes": 1725,
+    "fg_pct": 0.3658,
+    "points_per_shot": 1.0973,
+    "share_of_attempts": 0.0246
+  },
+  {
+    "season": "2002-03",
+    "zone": "Right Corner 3",
+    "attempts": 4560,
+    "makes": 1689,
+    "fg_pct": 0.3704,
+    "points_per_shot": 1.1112,
+    "share_of_attempts": 0.0238
+  },
+  {
+    "season": "2002-03",
+    "zone": "Above the Break 3",
+    "attempts": 25224,
+    "makes": 8751,
+    "fg_pct": 0.3469,
+    "points_per_shot": 1.0408,
+    "share_of_attempts": 0.1315
+  },
+  {
+    "season": "2003-04",
+    "zone": "Restricted Area",
+    "attempts": 59358,
+    "makes": 34542,
+    "fg_pct": 0.5819,
+    "points_per_shot": 1.1639,
+    "share_of_attempts": 0.3133
+  },
+  {
+    "season": "2003-04",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 27335,
+    "makes": 10552,
+    "fg_pct": 0.386,
+    "points_per_shot": 0.7721,
+    "share_of_attempts": 0.1443
+  },
+  {
+    "season": "2003-04",
+    "zone": "Mid-Range",
+    "attempts": 67657,
+    "makes": 25849,
+    "fg_pct": 0.3821,
+    "points_per_shot": 0.7641,
+    "share_of_attempts": 0.3571
+  },
+  {
+    "season": "2003-04",
+    "zone": "Left Corner 3",
+    "attempts": 5069,
+    "makes": 1919,
+    "fg_pct": 0.3786,
+    "points_per_shot": 1.1357,
+    "share_of_attempts": 0.0268
+  },
+  {
+    "season": "2003-04",
+    "zone": "Right Corner 3",
+    "attempts": 4499,
+    "makes": 1691,
+    "fg_pct": 0.3759,
+    "points_per_shot": 1.1276,
+    "share_of_attempts": 0.0237
+  },
+  {
+    "season": "2003-04",
+    "zone": "Above the Break 3",
+    "attempts": 25549,
+    "makes": 8694,
+    "fg_pct": 0.3403,
+    "points_per_shot": 1.0209,
+    "share_of_attempts": 0.1348
+  },
+  {
+    "season": "2004-05",
+    "zone": "Restricted Area",
+    "attempts": 63163,
+    "makes": 36974,
+    "fg_pct": 0.5854,
+    "points_per_shot": 1.1707,
+    "share_of_attempts": 0.3202
+  },
+  {
+    "season": "2004-05",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 25758,
+    "makes": 10247,
+    "fg_pct": 0.3978,
+    "points_per_shot": 0.7956,
+    "share_of_attempts": 0.1306
+  },
+  {
+    "season": "2004-05",
+    "zone": "Mid-Range",
+    "attempts": 70034,
+    "makes": 27469,
+    "fg_pct": 0.3922,
+    "points_per_shot": 0.7844,
+    "share_of_attempts": 0.355
+  },
+  {
+    "season": "2004-05",
+    "zone": "Left Corner 3",
+    "attempts": 5541,
+    "makes": 2090,
+    "fg_pct": 0.3772,
+    "points_per_shot": 1.1316,
+    "share_of_attempts": 0.0281
+  },
+  {
+    "season": "2004-05",
+    "zone": "Right Corner 3",
+    "attempts": 5307,
+    "makes": 2066,
+    "fg_pct": 0.3893,
+    "points_per_shot": 1.1679,
+    "share_of_attempts": 0.0269
+  },
+  {
+    "season": "2004-05",
+    "zone": "Above the Break 3",
+    "attempts": 27460,
+    "makes": 9586,
+    "fg_pct": 0.3491,
+    "points_per_shot": 1.0473,
+    "share_of_attempts": 0.1392
+  },
+  {
+    "season": "2005-06",
+    "zone": "Restricted Area",
+    "attempts": 63017,
+    "makes": 37304,
+    "fg_pct": 0.592,
+    "points_per_shot": 1.1839,
+    "share_of_attempts": 0.3249
+  },
+  {
+    "season": "2005-06",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 25107,
+    "makes": 10167,
+    "fg_pct": 0.4049,
+    "points_per_shot": 0.8099,
+    "share_of_attempts": 0.1295
+  },
+  {
+    "season": "2005-06",
+    "zone": "Mid-Range",
+    "attempts": 66926,
+    "makes": 26627,
+    "fg_pct": 0.3979,
+    "points_per_shot": 0.7957,
+    "share_of_attempts": 0.3451
+  },
+  {
+    "season": "2005-06",
+    "zone": "Left Corner 3",
+    "attempts": 5668,
+    "makes": 2184,
+    "fg_pct": 0.3853,
+    "points_per_shot": 1.156,
+    "share_of_attempts": 0.0292
+  },
+  {
+    "season": "2005-06",
+    "zone": "Right Corner 3",
+    "attempts": 5409,
+    "makes": 2123,
+    "fg_pct": 0.3925,
+    "points_per_shot": 1.1775,
+    "share_of_attempts": 0.0279
+  },
+  {
+    "season": "2005-06",
+    "zone": "Above the Break 3",
+    "attempts": 27816,
+    "makes": 9752,
+    "fg_pct": 0.3506,
+    "points_per_shot": 1.0518,
+    "share_of_attempts": 0.1434
+  },
+  {
+    "season": "2006-07",
+    "zone": "Restricted Area",
+    "attempts": 64492,
+    "makes": 38707,
+    "fg_pct": 0.6002,
+    "points_per_shot": 1.2004,
+    "share_of_attempts": 0.3296
+  },
+  {
+    "season": "2006-07",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 25213,
+    "makes": 10410,
+    "fg_pct": 0.4129,
+    "points_per_shot": 0.8258,
+    "share_of_attempts": 0.1288
+  },
+  {
+    "season": "2006-07",
+    "zone": "Mid-Range",
+    "attempts": 64759,
+    "makes": 25839,
+    "fg_pct": 0.399,
+    "points_per_shot": 0.798,
+    "share_of_attempts": 0.3309
+  },
+  {
+    "season": "2006-07",
+    "zone": "Left Corner 3",
+    "attempts": 6296,
+    "makes": 2420,
+    "fg_pct": 0.3844,
+    "points_per_shot": 1.1531,
+    "share_of_attempts": 0.0322
+  },
+  {
+    "season": "2006-07",
+    "zone": "Right Corner 3",
+    "attempts": 5412,
+    "makes": 2076,
+    "fg_pct": 0.3836,
+    "points_per_shot": 1.1508,
+    "share_of_attempts": 0.0277
+  },
+  {
+    "season": "2006-07",
+    "zone": "Above the Break 3",
+    "attempts": 29524,
+    "makes": 10398,
+    "fg_pct": 0.3522,
+    "points_per_shot": 1.0566,
+    "share_of_attempts": 0.1509
+  },
+  {
+    "season": "2007-08",
+    "zone": "Restricted Area",
+    "attempts": 64133,
+    "makes": 38456,
+    "fg_pct": 0.5996,
+    "points_per_shot": 1.1993,
+    "share_of_attempts": 0.3206
+  },
+  {
+    "season": "2007-08",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 25911,
+    "makes": 10585,
+    "fg_pct": 0.4085,
+    "points_per_shot": 0.817,
+    "share_of_attempts": 0.1295
+  },
+  {
+    "season": "2007-08",
+    "zone": "Mid-Range",
+    "attempts": 65986,
+    "makes": 26528,
+    "fg_pct": 0.402,
+    "points_per_shot": 0.804,
+    "share_of_attempts": 0.3299
+  },
+  {
+    "season": "2007-08",
+    "zone": "Left Corner 3",
+    "attempts": 6340,
+    "makes": 2479,
+    "fg_pct": 0.391,
+    "points_per_shot": 1.173,
+    "share_of_attempts": 0.0317
+  },
+  {
+    "season": "2007-08",
+    "zone": "Right Corner 3",
+    "attempts": 5822,
+    "makes": 2327,
+    "fg_pct": 0.3997,
+    "points_per_shot": 1.1991,
+    "share_of_attempts": 0.0291
+  },
+  {
+    "season": "2007-08",
+    "zone": "Above the Break 3",
+    "attempts": 31841,
+    "makes": 11284,
+    "fg_pct": 0.3544,
+    "points_per_shot": 1.0632,
+    "share_of_attempts": 0.1592
+  },
+  {
+    "season": "2008-09",
+    "zone": "Restricted Area",
+    "attempts": 65152,
+    "makes": 38818,
+    "fg_pct": 0.5958,
+    "points_per_shot": 1.1916,
+    "share_of_attempts": 0.3281
+  },
+  {
+    "season": "2008-09",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 25414,
+    "makes": 10478,
+    "fg_pct": 0.4123,
+    "points_per_shot": 0.8246,
+    "share_of_attempts": 0.128
+  },
+  {
+    "season": "2008-09",
+    "zone": "Mid-Range",
+    "attempts": 63990,
+    "makes": 25686,
+    "fg_pct": 0.4014,
+    "points_per_shot": 0.8028,
+    "share_of_attempts": 0.3222
+  },
+  {
+    "season": "2008-09",
+    "zone": "Left Corner 3",
+    "attempts": 6748,
+    "makes": 2657,
+    "fg_pct": 0.3937,
+    "points_per_shot": 1.1812,
+    "share_of_attempts": 0.034
+  },
+  {
+    "season": "2008-09",
+    "zone": "Right Corner 3",
+    "attempts": 5943,
+    "makes": 2346,
+    "fg_pct": 0.3948,
+    "points_per_shot": 1.1843,
+    "share_of_attempts": 0.0299
+  },
+  {
+    "season": "2008-09",
+    "zone": "Above the Break 3",
+    "attempts": 31338,
+    "makes": 11307,
+    "fg_pct": 0.3608,
+    "points_per_shot": 1.0824,
+    "share_of_attempts": 0.1578
+  },
+  {
+    "season": "2009-10",
+    "zone": "Restricted Area",
+    "attempts": 66762,
+    "makes": 40450,
+    "fg_pct": 0.6059,
+    "points_per_shot": 1.2118,
+    "share_of_attempts": 0.333
+  },
+  {
+    "season": "2009-10",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 26426,
+    "makes": 11180,
+    "fg_pct": 0.4231,
+    "points_per_shot": 0.8461,
+    "share_of_attempts": 0.1318
+  },
+  {
+    "season": "2009-10",
+    "zone": "Mid-Range",
+    "attempts": 63169,
+    "makes": 25277,
+    "fg_pct": 0.4001,
+    "points_per_shot": 0.8003,
+    "share_of_attempts": 0.3151
+  },
+  {
+    "season": "2009-10",
+    "zone": "Left Corner 3",
+    "attempts": 6263,
+    "makes": 2452,
+    "fg_pct": 0.3915,
+    "points_per_shot": 1.1745,
+    "share_of_attempts": 0.0312
+  },
+  {
+    "season": "2009-10",
+    "zone": "Right Corner 3",
+    "attempts": 5633,
+    "makes": 2199,
+    "fg_pct": 0.3904,
+    "points_per_shot": 1.1711,
+    "share_of_attempts": 0.0281
+  },
+  {
+    "season": "2009-10",
+    "zone": "Above the Break 3",
+    "attempts": 32238,
+    "makes": 11145,
+    "fg_pct": 0.3457,
+    "points_per_shot": 1.0371,
+    "share_of_attempts": 0.1608
+  },
+  {
+    "season": "2010-11",
+    "zone": "Restricted Area",
+    "attempts": 62928,
+    "makes": 39009,
+    "fg_pct": 0.6199,
+    "points_per_shot": 1.2398,
+    "share_of_attempts": 0.3158
+  },
+  {
+    "season": "2010-11",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 30583,
+    "makes": 11923,
+    "fg_pct": 0.3899,
+    "points_per_shot": 0.7797,
+    "share_of_attempts": 0.1535
+  },
+  {
+    "season": "2010-11",
+    "zone": "Mid-Range",
+    "attempts": 61950,
+    "makes": 24801,
+    "fg_pct": 0.4003,
+    "points_per_shot": 0.8007,
+    "share_of_attempts": 0.3109
+  },
+  {
+    "season": "2010-11",
+    "zone": "Left Corner 3",
+    "attempts": 6474,
+    "makes": 2535,
+    "fg_pct": 0.3916,
+    "points_per_shot": 1.1747,
+    "share_of_attempts": 0.0325
+  },
+  {
+    "season": "2010-11",
+    "zone": "Right Corner 3",
+    "attempts": 5871,
+    "makes": 2332,
+    "fg_pct": 0.3972,
+    "points_per_shot": 1.1916,
+    "share_of_attempts": 0.0295
+  },
+  {
+    "season": "2010-11",
+    "zone": "Above the Break 3",
+    "attempts": 31486,
+    "makes": 10999,
+    "fg_pct": 0.3493,
+    "points_per_shot": 1.048,
+    "share_of_attempts": 0.158
+  },
+  {
+    "season": "2011-12",
+    "zone": "Restricted Area",
+    "attempts": 52099,
+    "makes": 31512,
+    "fg_pct": 0.6048,
+    "points_per_shot": 1.2097,
+    "share_of_attempts": 0.3238
+  },
+  {
+    "season": "2011-12",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 23943,
+    "makes": 9119,
+    "fg_pct": 0.3809,
+    "points_per_shot": 0.7617,
+    "share_of_attempts": 0.1488
+  },
+  {
+    "season": "2011-12",
+    "zone": "Mid-Range",
+    "attempts": 48783,
+    "makes": 18893,
+    "fg_pct": 0.3873,
+    "points_per_shot": 0.7746,
+    "share_of_attempts": 0.3032
+  },
+  {
+    "season": "2011-12",
+    "zone": "Left Corner 3",
+    "attempts": 4998,
+    "makes": 1880,
+    "fg_pct": 0.3762,
+    "points_per_shot": 1.1285,
+    "share_of_attempts": 0.0311
+  },
+  {
+    "season": "2011-12",
+    "zone": "Right Corner 3",
+    "attempts": 4791,
+    "makes": 1799,
+    "fg_pct": 0.3755,
+    "points_per_shot": 1.1265,
+    "share_of_attempts": 0.0298
+  },
+  {
+    "season": "2011-12",
+    "zone": "Above the Break 3",
+    "attempts": 26287,
+    "makes": 8994,
+    "fg_pct": 0.3421,
+    "points_per_shot": 1.0264,
+    "share_of_attempts": 0.1634
+  },
+  {
+    "season": "2012-13",
+    "zone": "Restricted Area",
+    "attempts": 66135,
+    "makes": 39988,
+    "fg_pct": 0.6046,
+    "points_per_shot": 1.2093,
+    "share_of_attempts": 0.3288
+  },
+  {
+    "season": "2012-13",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 29312,
+    "makes": 11271,
+    "fg_pct": 0.3845,
+    "points_per_shot": 0.769,
+    "share_of_attempts": 0.1457
+  },
+  {
+    "season": "2012-13",
+    "zone": "Mid-Range",
+    "attempts": 57083,
+    "makes": 22416,
+    "fg_pct": 0.3927,
+    "points_per_shot": 0.7854,
+    "share_of_attempts": 0.2838
+  },
+  {
+    "season": "2012-13",
+    "zone": "Left Corner 3",
+    "attempts": 7056,
+    "makes": 2726,
+    "fg_pct": 0.3863,
+    "points_per_shot": 1.159,
+    "share_of_attempts": 0.0351
+  },
+  {
+    "season": "2012-13",
+    "zone": "Right Corner 3",
+    "attempts": 6474,
+    "makes": 2547,
+    "fg_pct": 0.3934,
+    "points_per_shot": 1.1803,
+    "share_of_attempts": 0.0322
+  },
+  {
+    "season": "2012-13",
+    "zone": "Above the Break 3",
+    "attempts": 35099,
+    "makes": 12319,
+    "fg_pct": 0.351,
+    "points_per_shot": 1.0529,
+    "share_of_attempts": 0.1745
+  },
+  {
+    "season": "2013-14",
+    "zone": "Restricted Area",
+    "attempts": 66016,
+    "makes": 40159,
+    "fg_pct": 0.6083,
+    "points_per_shot": 1.2166,
+    "share_of_attempts": 0.3241
+  },
+  {
+    "season": "2013-14",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 30451,
+    "makes": 11973,
+    "fg_pct": 0.3932,
+    "points_per_shot": 0.7864,
+    "share_of_attempts": 0.1495
+  },
+  {
+    "season": "2013-14",
+    "zone": "Mid-Range",
+    "attempts": 54720,
+    "makes": 21593,
+    "fg_pct": 0.3946,
+    "points_per_shot": 0.7892,
+    "share_of_attempts": 0.2687
+  },
+  {
+    "season": "2013-14",
+    "zone": "Left Corner 3",
+    "attempts": 7136,
+    "makes": 2792,
+    "fg_pct": 0.3913,
+    "points_per_shot": 1.1738,
+    "share_of_attempts": 0.035
+  },
+  {
+    "season": "2013-14",
+    "zone": "Right Corner 3",
+    "attempts": 6380,
+    "makes": 2483,
+    "fg_pct": 0.3892,
+    "points_per_shot": 1.1676,
+    "share_of_attempts": 0.0313
+  },
+  {
+    "season": "2013-14",
+    "zone": "Above the Break 3",
+    "attempts": 38979,
+    "makes": 13750,
+    "fg_pct": 0.3528,
+    "points_per_shot": 1.0583,
+    "share_of_attempts": 0.1914
+  },
+  {
+    "season": "2014-15",
+    "zone": "Restricted Area",
+    "attempts": 66134,
+    "makes": 39735,
+    "fg_pct": 0.6008,
+    "points_per_shot": 1.2017,
+    "share_of_attempts": 0.3224
+  },
+  {
+    "season": "2014-15",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 30517,
+    "makes": 11976,
+    "fg_pct": 0.3924,
+    "points_per_shot": 0.7849,
+    "share_of_attempts": 0.1488
+  },
+  {
+    "season": "2014-15",
+    "zone": "Mid-Range",
+    "attempts": 53776,
+    "makes": 21274,
+    "fg_pct": 0.3956,
+    "points_per_shot": 0.7912,
+    "share_of_attempts": 0.2622
+  },
+  {
+    "season": "2014-15",
+    "zone": "Left Corner 3",
+    "attempts": 7374,
+    "makes": 2801,
+    "fg_pct": 0.3798,
+    "points_per_shot": 1.1395,
+    "share_of_attempts": 0.0359
+  },
+  {
+    "season": "2014-15",
+    "zone": "Right Corner 3",
+    "attempts": 6987,
+    "makes": 2738,
+    "fg_pct": 0.3919,
+    "points_per_shot": 1.1756,
+    "share_of_attempts": 0.0341
+  },
+  {
+    "season": "2014-15",
+    "zone": "Above the Break 3",
+    "attempts": 40335,
+    "makes": 13744,
+    "fg_pct": 0.3407,
+    "points_per_shot": 1.0222,
+    "share_of_attempts": 0.1966
+  },
+  {
+    "season": "2015-16",
+    "zone": "Restricted Area",
+    "attempts": 67443,
+    "makes": 40634,
+    "fg_pct": 0.6025,
+    "points_per_shot": 1.205,
+    "share_of_attempts": 0.3251
+  },
+  {
+    "season": "2015-16",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 30224,
+    "makes": 12091,
+    "fg_pct": 0.4,
+    "points_per_shot": 0.8001,
+    "share_of_attempts": 0.1457
+  },
+  {
+    "season": "2015-16",
+    "zone": "Mid-Range",
+    "attempts": 51133,
+    "makes": 20384,
+    "fg_pct": 0.3986,
+    "points_per_shot": 0.7973,
+    "share_of_attempts": 0.2465
+  },
+  {
+    "season": "2015-16",
+    "zone": "Left Corner 3",
+    "attempts": 7864,
+    "makes": 2939,
+    "fg_pct": 0.3737,
+    "points_per_shot": 1.1212,
+    "share_of_attempts": 0.0379
+  },
+  {
+    "season": "2015-16",
+    "zone": "Right Corner 3",
+    "attempts": 7360,
+    "makes": 2803,
+    "fg_pct": 0.3808,
+    "points_per_shot": 1.1425,
+    "share_of_attempts": 0.0355
+  },
+  {
+    "season": "2015-16",
+    "zone": "Above the Break 3",
+    "attempts": 43429,
+    "makes": 15149,
+    "fg_pct": 0.3488,
+    "points_per_shot": 1.0465,
+    "share_of_attempts": 0.2093
+  },
+  {
+    "season": "2016-17",
+    "zone": "Restricted Area",
+    "attempts": 67289,
+    "makes": 41113,
+    "fg_pct": 0.611,
+    "points_per_shot": 1.222,
+    "share_of_attempts": 0.3213
+  },
+  {
+    "season": "2016-17",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 29823,
+    "makes": 12453,
+    "fg_pct": 0.4176,
+    "points_per_shot": 0.8351,
+    "share_of_attempts": 0.1424
+  },
+  {
+    "season": "2016-17",
+    "zone": "Mid-Range",
+    "attempts": 46575,
+    "makes": 18747,
+    "fg_pct": 0.4025,
+    "points_per_shot": 0.805,
+    "share_of_attempts": 0.2224
+  },
+  {
+    "season": "2016-17",
+    "zone": "Left Corner 3",
+    "attempts": 8031,
+    "makes": 3102,
+    "fg_pct": 0.3863,
+    "points_per_shot": 1.1588,
+    "share_of_attempts": 0.0383
+  },
+  {
+    "season": "2016-17",
+    "zone": "Right Corner 3",
+    "attempts": 7640,
+    "makes": 2966,
+    "fg_pct": 0.3882,
+    "points_per_shot": 1.1647,
+    "share_of_attempts": 0.0365
+  },
+  {
+    "season": "2016-17",
+    "zone": "Above the Break 3",
+    "attempts": 50072,
+    "makes": 17599,
+    "fg_pct": 0.3515,
+    "points_per_shot": 1.0544,
+    "share_of_attempts": 0.2391
+  },
+  {
+    "season": "2017-18",
+    "zone": "Restricted Area",
+    "attempts": 66875,
+    "makes": 42188,
+    "fg_pct": 0.6308,
+    "points_per_shot": 1.2617,
+    "share_of_attempts": 0.3167
+  },
+  {
+    "season": "2017-18",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 33243,
+    "makes": 13201,
+    "fg_pct": 0.3971,
+    "points_per_shot": 0.7942,
+    "share_of_attempts": 0.1574
+  },
+  {
+    "season": "2017-18",
+    "zone": "Mid-Range",
+    "attempts": 40336,
+    "makes": 16271,
+    "fg_pct": 0.4034,
+    "points_per_shot": 0.8068,
+    "share_of_attempts": 0.191
+  },
+  {
+    "season": "2017-18",
+    "zone": "Left Corner 3",
+    "attempts": 8169,
+    "makes": 3133,
+    "fg_pct": 0.3835,
+    "points_per_shot": 1.1506,
+    "share_of_attempts": 0.0387
+  },
+  {
+    "season": "2017-18",
+    "zone": "Right Corner 3",
+    "attempts": 7440,
+    "makes": 3007,
+    "fg_pct": 0.4042,
+    "points_per_shot": 1.2125,
+    "share_of_attempts": 0.0352
+  },
+  {
+    "season": "2017-18",
+    "zone": "Above the Break 3",
+    "attempts": 55120,
+    "makes": 19630,
+    "fg_pct": 0.3561,
+    "points_per_shot": 1.0684,
+    "share_of_attempts": 0.261
+  },
+  {
+    "season": "2018-19",
+    "zone": "Restricted Area",
+    "attempts": 72427,
+    "makes": 45574,
+    "fg_pct": 0.6292,
+    "points_per_shot": 1.2585,
+    "share_of_attempts": 0.3307
+  },
+  {
+    "season": "2018-19",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 35121,
+    "makes": 14176,
+    "fg_pct": 0.4036,
+    "points_per_shot": 0.8073,
+    "share_of_attempts": 0.1604
+  },
+  {
+    "season": "2018-19",
+    "zone": "Mid-Range",
+    "attempts": 33276,
+    "makes": 13405,
+    "fg_pct": 0.4028,
+    "points_per_shot": 0.8057,
+    "share_of_attempts": 0.152
+  },
+  {
+    "season": "2018-19",
+    "zone": "Left Corner 3",
+    "attempts": 9112,
+    "makes": 3519,
+    "fg_pct": 0.3862,
+    "points_per_shot": 1.1586,
+    "share_of_attempts": 0.0416
+  },
+  {
+    "season": "2018-19",
+    "zone": "Right Corner 3",
+    "attempts": 8771,
+    "makes": 3313,
+    "fg_pct": 0.3777,
+    "points_per_shot": 1.1332,
+    "share_of_attempts": 0.0401
+  },
+  {
+    "season": "2018-19",
+    "zone": "Above the Break 3",
+    "attempts": 60285,
+    "makes": 21061,
+    "fg_pct": 0.3494,
+    "points_per_shot": 1.0481,
+    "share_of_attempts": 0.2753
+  },
+  {
+    "season": "2019-20",
+    "zone": "Restricted Area",
+    "attempts": 60503,
+    "makes": 38441,
+    "fg_pct": 0.6354,
+    "points_per_shot": 1.2707,
+    "share_of_attempts": 0.3223
+  },
+  {
+    "season": "2019-20",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 30376,
+    "makes": 12129,
+    "fg_pct": 0.3993,
+    "points_per_shot": 0.7986,
+    "share_of_attempts": 0.1618
+  },
+  {
+    "season": "2019-20",
+    "zone": "Mid-Range",
+    "attempts": 25066,
+    "makes": 10145,
+    "fg_pct": 0.4047,
+    "points_per_shot": 0.8095,
+    "share_of_attempts": 0.1335
+  },
+  {
+    "season": "2019-20",
+    "zone": "Left Corner 3",
+    "attempts": 8380,
+    "makes": 3329,
+    "fg_pct": 0.3973,
+    "points_per_shot": 1.1918,
+    "share_of_attempts": 0.0446
+  },
+  {
+    "season": "2019-20",
+    "zone": "Right Corner 3",
+    "attempts": 7867,
+    "makes": 2991,
+    "fg_pct": 0.3802,
+    "points_per_shot": 1.1406,
+    "share_of_attempts": 0.0419
+  },
+  {
+    "season": "2019-20",
+    "zone": "Above the Break 3",
+    "attempts": 55519,
+    "makes": 19508,
+    "fg_pct": 0.3514,
+    "points_per_shot": 1.0541,
+    "share_of_attempts": 0.2958
+  },
+  {
+    "season": "2020-21",
+    "zone": "Restricted Area",
+    "attempts": 57440,
+    "makes": 36818,
+    "fg_pct": 0.641,
+    "points_per_shot": 1.282,
+    "share_of_attempts": 0.3012
+  },
+  {
+    "season": "2020-21",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 34224,
+    "makes": 14616,
+    "fg_pct": 0.4271,
+    "points_per_shot": 0.8541,
+    "share_of_attempts": 0.1795
+  },
+  {
+    "season": "2020-21",
+    "zone": "Mid-Range",
+    "attempts": 24558,
+    "makes": 10183,
+    "fg_pct": 0.4147,
+    "points_per_shot": 0.8293,
+    "share_of_attempts": 0.1288
+  },
+  {
+    "season": "2020-21",
+    "zone": "Left Corner 3",
+    "attempts": 9173,
+    "makes": 3644,
+    "fg_pct": 0.3973,
+    "points_per_shot": 1.1918,
+    "share_of_attempts": 0.0481
+  },
+  {
+    "season": "2020-21",
+    "zone": "Right Corner 3",
+    "attempts": 8460,
+    "makes": 3287,
+    "fg_pct": 0.3885,
+    "points_per_shot": 1.1656,
+    "share_of_attempts": 0.0444
+  },
+  {
+    "season": "2020-21",
+    "zone": "Above the Break 3",
+    "attempts": 56819,
+    "makes": 20464,
+    "fg_pct": 0.3602,
+    "points_per_shot": 1.0805,
+    "share_of_attempts": 0.298
+  },
+  {
+    "season": "2021-22",
+    "zone": "Restricted Area",
+    "attempts": 62987,
+    "makes": 41140,
+    "fg_pct": 0.6532,
+    "points_per_shot": 1.3063,
+    "share_of_attempts": 0.2912
+  },
+  {
+    "season": "2021-22",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 39668,
+    "makes": 16990,
+    "fg_pct": 0.4283,
+    "points_per_shot": 0.8566,
+    "share_of_attempts": 0.1834
+  },
+  {
+    "season": "2021-22",
+    "zone": "Mid-Range",
+    "attempts": 27712,
+    "makes": 11264,
+    "fg_pct": 0.4065,
+    "points_per_shot": 0.8129,
+    "share_of_attempts": 0.1281
+  },
+  {
+    "season": "2021-22",
+    "zone": "Left Corner 3",
+    "attempts": 11377,
+    "makes": 4371,
+    "fg_pct": 0.3842,
+    "points_per_shot": 1.1526,
+    "share_of_attempts": 0.0526
+  },
+  {
+    "season": "2021-22",
+    "zone": "Right Corner 3",
+    "attempts": 10091,
+    "makes": 3855,
+    "fg_pct": 0.382,
+    "points_per_shot": 1.1461,
+    "share_of_attempts": 0.0467
+  },
+  {
+    "season": "2021-22",
+    "zone": "Above the Break 3",
+    "attempts": 64447,
+    "makes": 22299,
+    "fg_pct": 0.346,
+    "points_per_shot": 1.038,
+    "share_of_attempts": 0.298
+  },
+  {
+    "season": "2022-23",
+    "zone": "Restricted Area",
+    "attempts": 64983,
+    "makes": 43298,
+    "fg_pct": 0.6663,
+    "points_per_shot": 1.3326,
+    "share_of_attempts": 0.2997
+  },
+  {
+    "season": "2022-23",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 42441,
+    "makes": 18827,
+    "fg_pct": 0.4436,
+    "points_per_shot": 0.8872,
+    "share_of_attempts": 0.1957
+  },
+  {
+    "season": "2022-23",
+    "zone": "Mid-Range",
+    "attempts": 25760,
+    "makes": 10831,
+    "fg_pct": 0.4205,
+    "points_per_shot": 0.8409,
+    "share_of_attempts": 0.1188
+  },
+  {
+    "season": "2022-23",
+    "zone": "Left Corner 3",
+    "attempts": 11066,
+    "makes": 4262,
+    "fg_pct": 0.3851,
+    "points_per_shot": 1.1554,
+    "share_of_attempts": 0.051
+  },
+  {
+    "season": "2022-23",
+    "zone": "Right Corner 3",
+    "attempts": 9939,
+    "makes": 3831,
+    "fg_pct": 0.3855,
+    "points_per_shot": 1.1564,
+    "share_of_attempts": 0.0458
+  },
+  {
+    "season": "2022-23",
+    "zone": "Above the Break 3",
+    "attempts": 62625,
+    "makes": 22201,
+    "fg_pct": 0.3545,
+    "points_per_shot": 1.0635,
+    "share_of_attempts": 0.2888
+  },
+  {
+    "season": "2023-24",
+    "zone": "Restricted Area",
+    "attempts": 64669,
+    "makes": 42884,
+    "fg_pct": 0.6631,
+    "points_per_shot": 1.3263,
+    "share_of_attempts": 0.2963
+  },
+  {
+    "season": "2023-24",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 43088,
+    "makes": 18982,
+    "fg_pct": 0.4405,
+    "points_per_shot": 0.8811,
+    "share_of_attempts": 0.1974
+  },
+  {
+    "season": "2023-24",
+    "zone": "Mid-Range",
+    "attempts": 24589,
+    "makes": 10293,
+    "fg_pct": 0.4186,
+    "points_per_shot": 0.8372,
+    "share_of_attempts": 0.1127
+  },
+  {
+    "season": "2023-24",
+    "zone": "Left Corner 3",
+    "attempts": 11523,
+    "makes": 4448,
+    "fg_pct": 0.386,
+    "points_per_shot": 1.158,
+    "share_of_attempts": 0.0528
+  },
+  {
+    "season": "2023-24",
+    "zone": "Right Corner 3",
+    "attempts": 10628,
+    "makes": 4185,
+    "fg_pct": 0.3938,
+    "points_per_shot": 1.1813,
+    "share_of_attempts": 0.0487
+  },
+  {
+    "season": "2023-24",
+    "zone": "Above the Break 3",
+    "attempts": 63770,
+    "makes": 22939,
+    "fg_pct": 0.3597,
+    "points_per_shot": 1.0791,
+    "share_of_attempts": 0.2922
+  },
+  {
+    "season": "2024-25",
+    "zone": "Restricted Area",
+    "attempts": 61190,
+    "makes": 40603,
+    "fg_pct": 0.6636,
+    "points_per_shot": 1.3271,
+    "share_of_attempts": 0.2794
+  },
+  {
+    "season": "2024-25",
+    "zone": "In The Paint (Non-RA)",
+    "attempts": 44475,
+    "makes": 19734,
+    "fg_pct": 0.4437,
+    "points_per_shot": 0.8874,
+    "share_of_attempts": 0.2031
+  },
+  {
+    "season": "2024-25",
+    "zone": "Mid-Range",
+    "attempts": 21402,
+    "makes": 8925,
+    "fg_pct": 0.417,
+    "points_per_shot": 0.834,
+    "share_of_attempts": 0.0977
+  },
+  {
+    "season": "2024-25",
+    "zone": "Left Corner 3",
+    "attempts": 12188,
+    "makes": 4706,
+    "fg_pct": 0.3861,
+    "points_per_shot": 1.1584,
+    "share_of_attempts": 0.0557
+  },
+  {
+    "season": "2024-25",
+    "zone": "Right Corner 3",
+    "attempts": 11397,
+    "makes": 4443,
+    "fg_pct": 0.3898,
+    "points_per_shot": 1.1695,
+    "share_of_attempts": 0.052
+  },
+  {
+    "season": "2024-25",
+    "zone": "Above the Break 3",
+    "attempts": 68358,
+    "makes": 24143,
+    "fg_pct": 0.3532,
+    "points_per_shot": 1.0596,
+    "share_of_attempts": 0.3121
+  }
+]

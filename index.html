@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why the Three-Point Shot Took Over the NBA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>Why the Three-Point Shot Took Over the NBA</h1>
+      <p class="lede">
+        Teams shoot far more threes today than in the late 1990s. Drag the season
+        slider to see how expected points per shot made mid-range jumpers a bad deal.
+      </p>
+
+      <!-- Shared season control for every chart on the page -->
+      <div class="controls" id="season-controls">
+        <label for="season-slider">
+          Season: <strong id="season-label">—</strong>
+        </label>
+        <div class="controls-row">
+          <input
+            type="range"
+            id="season-slider"
+            min="0"
+            max="0"
+            value="0"
+            step="1"
+            aria-valuetext=""
+          />
+          <button type="button" id="play-button" aria-pressed="false">Play</button>
+        </div>
+      </div>
+    </header>
+
+    <section id="the-change" class="section">
+      <h2>The Change</h2>
+      <div class="section-copy">
+        <p>
+          In the late 1990s, teams attempted roughly 13–17 threes per game.
+          By 2024–25 that number was nearly 38.
+        </p>
+        <p>
+          The climb steepens after the mid-2010s which was around the Warriors’ title run
+          and Houston’s three-heavy offense. The orange marker tracks the season
+          you select above.
+        </p>
+      </div>
+      <div id="trend-chart" class="chart" aria-label="Three-point attempts trend chart">
+        <p class="chart-placeholder">Trend chart loads here.</p>
+      </div>
+    </section>
+
+    <section id="the-math" class="section">
+      <h2>The Math</h2>
+      <div class="section-copy">
+        <p>
+          A made mid-range jumper is still worth two points, but those shots go in
+          less often than threes and rim attempts.
+        </p>
+        <p>
+          Sort the bars by points per shot and mid-range sits near the bottom in
+          almost every season. Corner threes and the restricted area sit near the top
+          so the “extra" point on a three more than makes up for a lower make rate.
+        </p>
+        <p>Click a bar to highlight that zone on the shot chart below.</p>
+      </div>
+      <div id="zone-chart" class="chart" aria-label="Points per shot by zone chart">
+        <p class="chart-placeholder">Zone chart loads here.</p>
+      </div>
+    </section>
+
+    <section id="where-shots-moved" class="section">
+      <h2>Where Shots Moved</h2>
+      <div class="section-copy">
+        <p>
+          Early seasons fill the mid-range with attempts. Later seasons thin that
+          band out and pile volume at the rim and beyond the arc.
+        </p>
+        <p>
+          Hex size is how often teams shoot from a spot, the color color is points per shot
+          versus the league average.
+        </p>
+      </div>
+      <div id="shot-chart" class="chart" aria-label="Shot location hexbin chart">
+        <p class="chart-placeholder">Shot chart loads here.</p>
+      </div>
+    </section>
+
+    <section id="sources" class="section">
+      <h2>Sources &amp; Acknowledgments</h2>
+      <ul class="sources-list">
+        <li>
+          Shot locations and team totals from
+          <a href="https://www.nba.com/stats">NBA.com Stats</a>
+          via the
+          <a href="https://github.com/swar/nba_api">nba_api</a>
+          Python package (regular season, 1996–97 through 2024–25).
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- D3 v7 + hexbin from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-hexbin@0.2.2/build/d3-hexbin.min.js"></script>
+
+  <!-- Chart modules, then shared app state -->
+  <script src="js/trendChart.js"></script>
+  <script src="js/zoneChart.js"></script>
+  <script src="js/shotChart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
