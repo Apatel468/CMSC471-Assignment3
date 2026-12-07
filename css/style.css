@@ -239,3 +239,21 @@ body {
     padding-top: 1.5rem;
   }
 }
+
+/* Current season shown right above each chart, so it's visible while playing */
+.season-badge {
+  margin: 0 0 0.4rem;
+  text-align: right;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.season-badge strong {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 4px;
+  background: var(--accent);
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}

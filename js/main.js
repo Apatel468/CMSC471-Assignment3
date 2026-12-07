@@ -40,6 +40,9 @@
     slider.value = String(state.seasonIndex);
     slider.setAttribute("aria-valuetext", season);
     label.textContent = season;
+    document.querySelectorAll(".season-badge strong").forEach((el) => {
+      el.textContent = season;
+    });
     updateCharts();
   }
 
